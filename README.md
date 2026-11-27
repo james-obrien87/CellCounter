@@ -1,6 +1,6 @@
 # Cell Counter
 
-A manual hemocytometer counting app in .NET MAUI (.NET 10), for iPhone, iPad and Mac (Mac Catalyst).
+A manual hemocytometer counting app in .NET MAUI (.NET 10), for iPhone and iPad.
 
 ## How it works
 
